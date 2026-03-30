@@ -1,4 +1,10 @@
-# Quantum vs Classical Binary Classification with Qiskit
+## Hybrid Quantum-Classical Machine Learning with Qiskit
+
+## Key Features
+- Hybrid quantum-classical machine learning workflow
+- Variational Quantum Classifier (VQC) using Qiskit
+- Classical baseline using SVM
+- Performance comparison between classical and quantum models
 
 This project compares a **classical machine learning classifier** with a **variational quantum classifier (VQC)** built with **Qiskit Machine Learning**.
 
@@ -83,9 +89,22 @@ This project demonstrates:
 - comparison against a classical baseline,
 - reproducible scientific coding.
 
+
+
 ## Possible extensions
 - add a neural network baseline,
 - test different feature maps,
+
+
+
+  ## Relevance
+This project demonstrates practical experience in:
+- Quantum computing with Qiskit
+- Machine learning model comparison
+- Scientific computing and data preprocessing
+- Hybrid quantum-classical approaches
+
+It reflects my interest in applying emerging technologies such as quantum computing and AI to real-world problems.
 - compare optimizers,
 - use cross-validation,
 - run on IBM Quantum hardware.
